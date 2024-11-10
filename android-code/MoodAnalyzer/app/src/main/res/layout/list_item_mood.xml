@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:elevation="10dp"
+    android:layout_margin="10dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="10dp">
+
+        <!-- Time Display -->
+        <TextView
+            android:id="@+id/tv_time"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Time"
+            android:textSize="16sp"
+            android:textStyle="bold" />
+
+        <!-- Mood Counts -->
+        <TextView
+            android:id="@+id/tv_angry"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Angry: 0" />
+
+        <TextView
+            android:id="@+id/tv_happy"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Happy: 0" />
+
+        <TextView
+            android:id="@+id/tv_sad"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Sad: 0" />
+
+        <TextView
+            android:id="@+id/tv_surprise"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Surprise: 0" />
+
+        <TextView
+            android:id="@+id/tv_disgust"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Disgust: 0" />
+
+        <TextView
+            android:id="@+id/tv_fear"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Fear: 0" />
+
+        <TextView
+            android:id="@+id/tv_neutral"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Neutral: 0" />
+
+    </LinearLayout>
+</androidx.cardview.widget.CardView>
