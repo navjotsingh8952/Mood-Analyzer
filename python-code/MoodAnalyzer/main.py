@@ -1,4 +1,5 @@
 import logging
+from time import time
 
 import cv2
 import requests
@@ -29,9 +30,8 @@ def capture_and_detect_mood():
         "surprise": 0,
         "neutral": 0
     }
-    capture_count = 0
-
-    while capture_count < 80:  # 80 captures in 1 minute
+    s_time = time()
+    while time() - s_time < 60:
         ret, frame = camera.read()
 
         if not ret:
@@ -61,9 +61,8 @@ def capture_and_detect_mood():
         cv2.imshow('Camera', frame)
 
         # Wait for 1 seconds before taking another photo
-        if cv2.waitKey(500) & 0xFF == ord('q'):
+        if cv2.waitKey(1) & 0xFF == ord('q'):
             break
-        capture_count += 1
 
     # After 1 minute (50 captures), send the aggregated mood data
     send_to_server(mood_count)
